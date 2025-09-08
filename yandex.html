@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>XENO</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<marquee><h1>SELAMAT DATANG DI XENO STORE</h1></marquee>
+<style type="text/css">
+     {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+     }
+     body{
+       width: 100%;
+       height: 100vh;
+       background: #00b;
+       display: flex;
+       justify-content: right;
+       align-items: right;
+     }
+     #btn{
+       width: 150px;
+       height: 50px;
+       border-width: 0px;
+       border-radius: 20px;
+       font-size: 20px;
+       font-weight: bold;
+       color: #f00;
+       cursor: pointer;
+     }
+     #btn:activie{
+       font-size: 23px;
+     }
+</style>
+</head>
+<body>
+<button id="btn" onclick="audio.play();">▶️Play Sound</button>
+<script type="text/javascript">
+  const audio = new Audio();
+  audio.src = "https://files.catbox.moe/btf7zl.aac";
+</script>
+</body>
+</html>
